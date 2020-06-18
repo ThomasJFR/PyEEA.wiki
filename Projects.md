@@ -36,6 +36,7 @@ my_project.add_cashflows([
      sp.Future( 300, 3),
      sp.Future( 1200, 5)
 ])
+```
 
 ### Accessing Cashflows
 
