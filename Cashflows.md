@@ -47,14 +47,17 @@ All cashflows can be converted to three forms:
 
 ### Periodic Effect
 
-The cashflow incurred by a model at a period *n* can be retrieved as follows:
+It can be desirable to get a particular cashflow at a point in time when considering more complex cashflow models. The cashflow incurred by a model at a period *n* can be retrieved as follows:
 
 ``` Python
-my_annuity = us.Annuity(1000, 10)
-
-my_annuity.cashflow_at(5)  # Output: $1000(F, 5)
+my_cashflow.cashflow_at(5)  # Output: $1000(F, 5)
 # Or, Equivalently,
-my_annuity @ 5             # Output: $1000(F, 5)
+my_cashflow[5]              # Output: $1000(F, 5)
+
+my_cashflow[6,8]  # Gets the cashflows incurred at periods 6 and 8
+my_cashflow[:3]   # Gets the cashflows incurred up to and including period 3
+my_cashflow[2:5]  # Gets the cashflows incurred between periods 2 and 5, inclusive
+my_cashflow[::2]  # Gets the cashflows incurred from every second period
 ```
 
 If the model incurs no cashflow at the specified period *n*, a `NullCashflow` is returned instead.
