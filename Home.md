@@ -3,7 +3,12 @@
 
 A Python3 library for performing engineering economics analysis.
 
-Features:
+**Basic Features**:
 * [[Cashflows]]
 * [[Projects]]
+
+**Advanced Cashflows**:
+* [[Depreciation]]
+
+**Output**:
 * [[Output]]
