@@ -1,4 +1,4 @@
-# Uncertainty Analysis
+# Simulation Analysis
 
 To analyse the effects of uncertainty in a Project, we can perform a Monte Carlo simulation. This is implemented in the `simulation_analysis` method as shown:
 
