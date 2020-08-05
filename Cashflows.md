@@ -1,8 +1,12 @@
 # Cashflows
 
-A cashflow represents a payment (or series of payments) at a discrete point (or points) in time.
+A cashflow represents a payment or series of payments at some point in time.
 
 ## Cashflow Models
+
+Cashflows share two common features:
+ * Titles: All cashflows have some human-readable name
+ * Tags: Cashflows may have string tags that identify them as belonging to a particular group; see [[Taxation]]
 
 ### Single Payments
 
