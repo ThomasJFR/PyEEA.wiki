@@ -32,6 +32,16 @@ us.Perpetuity(100)			#  $100('A', 'inf')
 us.GeoPerpetuity(100, 0.05)		#  $100('g', 'inf', 5%)
 ```
 
+### Dynamic Series
+
+A dynamic series represents a cashflow whose behaviour cannot be concisely described by mathematics. (An example might include taxes that apply to a set of cashflows) Instead of an _amount_, these cashflows have an _amount_fun_ function which can be called to generate a cashflow at period n.
+
+``` Python
+from PyEEA import DynamicSeriesFactory as ds
+
+ds.TaxCashflow(...)
+```
+
 ### NullCashflow
 
 A `NullCashflow` represents a payment of $0. Any binary operations made with a NullCashflow return the other operand. It is not typically used by a programmer but may appear under certain circumstances as discussed in the following sections.
