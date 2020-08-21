@@ -36,6 +36,17 @@ us.Perpetuity(100)			#  $100('A', 'inf')
 us.GeoPerpetuity(100, 0.05)		#  $100('g', 'inf', 5%)
 ```
 
+### Forecast Models
+
+Forecast models apply a more complex behaviour to cashflows as they progress in time.
+
+``` Python
+from PyEEA import LearningCurve,
+
+LearningCurve(-10000, 0.)
+```
+
+
 ### Dynamic Series
 
 A dynamic series represents a cashflow whose behaviour cannot be concisely described by mathematics. (An example might include taxes that apply to a set of cashflows) Instead of an _amount_, these cashflows have an _amount_fun_ function which can be called to generate a cashflow at period n.
