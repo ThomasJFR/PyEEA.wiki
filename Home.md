@@ -8,6 +8,7 @@ A Python3 library for performing engineering economics analysis. The library is 
 * [[Projects]]
 * [[Taxation]]
 * [[Depreciation]]
+* [[Example]]
 
 **Analysis Engines**
 * [[Sensitivity Analysis]]
